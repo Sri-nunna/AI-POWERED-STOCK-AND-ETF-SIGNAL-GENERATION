@@ -258,7 +258,7 @@ Hybrid Analysis
      ↓
 ┌─────────────────────────────────┐
 │ Layer 2: Technical Rules        │
-│ Validate the trend               │
+│ Validate the trend              │
 └─────────────────────────────────┘
      ↓
 Signal Generation
@@ -290,12 +290,6 @@ A final BUY/SELL/HOLD signal is generated with a Confidence Score.
 
 **5. Display**
 Results are shown on the Dashboard and sent via Email (if configured).
-
----
-
-# 👨‍💻 Built By
-
-**Aman (DE Team)**
 
 ---
 
